@@ -34,7 +34,7 @@ const Terms = () => {
                   your purchase. We will contact you to confirm your order details.
                 </p>
                 <p className="mt-3">
-                  The $8,485 purchase price includes $500 for delivery and $1,000 for installation.
+                  The $9,485 purchase price includes $500 for delivery and $1,000 for installation.
                   The remaining balance, including applicable taxes, is due when your sauna ships.
                 </p>
                 <p className="mt-3">
@@ -57,8 +57,8 @@ const Terms = () => {
                 </p>
                 <p className="mt-3">
                   Your refund will equal the amount paid, less the included $500 delivery charge,
-                  $1,000 installation charge, and a $500 pickup fee. For an $8,485 purchase, this
-                  results in a $6,485 refund before any damage deductions and applicable tax adjustments.
+                  $1,000 installation charge, and a $500 pickup fee. For an $9,485 purchase, this
+                  results in a $7,485 refund before any damage deductions and applicable tax adjustments.
                 </p>
                 <p className="mt-3">
                   The sauna must be complete and free of customer-caused damage beyond ordinary wear.

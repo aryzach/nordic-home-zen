@@ -115,7 +115,7 @@ const ProductHero = () => {
               Anywhere Sauna
             </h1>
             <p className="text-[20px] font-bold tracking-[0.025em] text-[#1c1d1d] mb-1">
-              $8,485
+              $9,485
             </p>
             <p className="text-[13px] leading-[1.6] tracking-[0.025em] text-[#1c1d1d]/70 mb-4">
               Delivery and installation included

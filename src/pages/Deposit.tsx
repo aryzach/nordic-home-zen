@@ -68,7 +68,7 @@ const Deposit = () => {
                   </a>
                 </div>
                 <p className="text-[13px] leading-[1.6] tracking-[0.025em] text-[#1c1d1d]/70 mb-8">
-                  Pay $500 today, remaining $7,985 plus applicable taxes due when your sauna ships
+                  Pay $500 today, remaining $8,985 plus applicable taxes due when your sauna ships
                 </p>
               </div>
             </div>

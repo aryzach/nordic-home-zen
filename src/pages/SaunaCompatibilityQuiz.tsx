@@ -398,7 +398,7 @@ function buildRecommendations(a: Answers): RecommendationResult {
       estInstallCost: "$0 install (standard 120V outlet)",
       useCase: "Steam sauna for apartments, rentals, condos, and homes",
       image: "/images/sauna-type-anywhere.jpg",
-      totalCost: "$8,485 with delivery and installation included",
+      totalCost: "$9,485 with delivery and installation included",
       plugIn: true,
       isAnywhere: true,
     },
@@ -1553,7 +1553,7 @@ const ComparisonTable = () => {
     { name: "Traditional custom" },
   ];
   const rows: { label: string; values: string[] }[] = [
-    { label: "Price", values: ["$8,485", "$4,500–$6,000", "$5,000–$8,000", "$15,000+"] },
+    { label: "Price", values: ["$9,485", "$4,500–$6,000", "$5,000–$8,000", "$15,000+"] },
     { label: "Expected install cost", values: ["$0", "$800–$2,500", "$1,500–$4,000", "$5,000–$20,000"] },
     { label: "Electrician needed", values: ["No", "Yes (240V)", "Yes (240V)", "Yes"] },
     { label: "Expected temperature", values: ["170–200°F", "170–200°F", "160–200°F", "180–200°F"] },
@@ -1561,7 +1561,7 @@ const ComparisonTable = () => {
     { label: "Outdoor", values: ["Yes", "Yes", "Yes", "Yes"] },
     { label: "Apartment friendly", values: ["Yes", "No", "No", "No"] },
     { label: "Moveable", values: ["Yes", "No", "No", "No"] },
-    { label: "Est. total installed cost", values: ["$8,485", "$5,300–$8,500", "$6,500–$12,000", "$20,000–$35,000"] },
+    { label: "Est. total installed cost", values: ["$9,485", "$5,300–$8,500", "$6,500–$12,000", "$20,000–$35,000"] },
   ];
   return (
     <div className="mt-12">
